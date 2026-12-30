@@ -1,10 +1,10 @@
 
-<h2>
+<h1>
   Maya Shapiro
   <a href="https://www.linkedin.com/in/mayashapiro1/">
     <img align="right" src="https://skillicons.dev/icons?i=linkedin" width="32" alt="LinkedIn"/>
   </a>
-</h2>
+</h1>
 
 <p>
   <strong>Engineering Systems & Computing (co-op)</strong><br/>
@@ -17,15 +17,15 @@
 </p>
 
 
-<h3>About Me</h3>
+<h2>About Me</h2>
 
 <p>
 I'm naturally curious about how things work and how they could work better. I enjoy taking on projects that challenge me to learn new skills, think creatively, and turn ideas into working systems.
 </p>
 
 
-<h3>Personal Projects</h3>
-<h4>Autonomous Table Cleaning Robot</h4>
+<h2>Personal Projects</h2>
+<h3>Autonomous Table Cleaning Robot</h3>
 
 <p>
   <img src="https://img.shields.io/badge/Status-In%20Progress-D97706?style=flat"/>
@@ -50,3 +50,5 @@ I'm naturally curious about how things work and how they could work better. I en
 <p>
   <b>Technologies:</b> ESP32 · Raspberry Pi · OpenCV · KiCad · SolidWorks
 </p>
+
+<h2>Academic Projects/Labs</h2>
