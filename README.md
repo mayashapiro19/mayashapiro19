@@ -68,7 +68,7 @@ I enjoy understanding how things work, exploring how they can be improved, and b
   </tr>
   <tr>
     <td width="32%" align="left" valign="middle">
-      <img src="assets/KUKA.gif" width="260" alt="KUKA maze demonstration"/>
+      <img src="assets/Kuka.gif" width="260" alt="KUKA maze demonstration"/>
     </td>
     <td width="68%" align="left" valign="top">
       <strong>KUKA — Industrial Robot</strong>
